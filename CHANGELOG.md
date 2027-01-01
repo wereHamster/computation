@@ -1,5 +1,11 @@
 # computation
 
+## 2.1.5
+
+### Patch Changes
+
+- **Include README and LICENSE in the published package** ([#606](https://github.com/wereHamster/computation/pull/606)) - Releases are now also created and published automatically when the version changes.
+
 ## 2.1.4
 
 ### Patch Changes
